@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# Persistent storage for SQLite (requires Netlify Blobs addon or persistent disk)
+# For production, consider migrating to a cloud database (PlanetScale, Turso, etc.)
